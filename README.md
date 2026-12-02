@@ -4,11 +4,19 @@
 
 EmailDJ helps independent consultants keep track of client requests, commitments, approvals, and unanswered replies. See what needs your attention, what you're waiting for, and the conversation behind each task.
 
-[Explore the interactive demo](https://emaildj.com/#workspace) · [Visit EmailDJ](https://emaildj.com/) · [See plans](https://emaildj.com/#plans) · [Share feedback](https://github.com/dataolllo/emaildj-app/issues)
+**[Try the live demo](https://emaildj.com/demo)** · [Visit EmailDJ](https://emaildj.com/) · [See plans](https://emaildj.com/#plans) · [Share feedback](https://github.com/dataolllo/emaildj-app/issues)
 
 ![EmailDJ Today view with sample tasks](https://emaildj.com/screens/today.png)
 
 *The screenshot and interactive demo use sample data.*
+
+## Try this in 60 seconds
+
+1. **[Open the demo](https://emaildj.com/demo).** No install, sign-in, mailbox connection, or payment details needed.
+2. **Open Today → To do.** Find **Please confirm the launch plan by 4 PM** to see the client request and the suggested next step.
+3. **Switch to Waiting.** Open **Brand assets for the launch** to see who owes you the logo files and brand guidelines.
+
+The workspace uses fictional email. Nothing is sent, and **Reset** restores the sample.
 
 ## What you can do
 
@@ -20,7 +28,7 @@ EmailDJ helps independent consultants keep track of client requests, commitments
 
 ## Try EmailDJ
 
-- [Explore the sample workspace](https://emaildj.com/#workspace) — no real emails are sent in the demo.
+- [Explore the sample workspace](https://emaildj.com/demo) — no real emails are sent in the demo.
 - [Open the web app](https://app.emaildj.com/).
 - [Get EmailDJ for Windows](https://apps.microsoft.com/detail/9P69CV5KVQT6) or [Android](https://play.google.com/store/apps/details?id=com.emaildj.emaildj).
 
