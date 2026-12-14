@@ -18,6 +18,8 @@ EmailDJ helps independent consultants keep track of client requests, commitments
 
 The workspace uses fictional email. Nothing is sent, and **Reset** restores the sample.
 
+**[Use the client follow-up checklist](guides/client-follow-up-checklist.md)** to track approvals, revised instructions, and who owes the next reply.
+
 ## What you can do
 
 - **See your work in one place.** Keep To do, Waiting, and Done separate, with the source conversation close by.
